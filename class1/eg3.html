@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js"></script>
+</head>
+<body>
+    <button id="open">Open Dialog</button>
+    <div id="dialog" title="hello jquery ui !" style="display:none;">
+    <p>this is a simple dialg box</p>
+    </div>
+
+    <script>
+$(function(){
+    $("#open").click(function(){
+       $("#dialog").dialog();
+});
+}); 
+</script>
+</body>
+</html>

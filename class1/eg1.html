@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Jquery Example</title>
+</head>
+<body>
+    <h2>My First Jquery Example</h2>
+    <p>This is a paragraph that we can hide or show using Jquery</p>
+    <button id="hideBtn">Hide</button>
+    <button id="showBtn">Show</button>
+<script>
+    $(document).ready(function) {
+      $("#hideBtn").click(function() {
+        $("p").hide();
+      });    
+
+      $("#showBtn").click(function() {
+        $("p").show();
+      });
+    });  
+</script>
+</body>
+</html>
